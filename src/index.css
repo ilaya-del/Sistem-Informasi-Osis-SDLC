@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --color-blue-osis-50: #f0f7ff;
+  --color-blue-osis-100: #e0f2fe;
+  --color-blue-osis-200: #bae6fd;
+  --color-blue-osis-300: #7dd3fc;
+  --color-blue-osis-400: #38bdf8;
+  --color-blue-osis-500: #0ea5e9;
+  --color-blue-osis-900: #0c4a6e;
+  
+  --color-teal-osis-100: #f0fdfa;
+  --color-teal-osis-500: #2dd4bf;
+  --color-indigo-osis-100: #eef2ff;
+  --color-indigo-osis-500: #6366f1;
+  --color-yellow-osis-100: #fefce8;
+  --color-yellow-osis-600: #ca8a04;
+}
+
+@layer base {
+  body {
+    @apply bg-blue-osis-50 text-blue-osis-900 antialiased;
+  }
+}
+
+.glass-panel {
+  @apply bg-white border border-blue-osis-100 shadow-sm transition-all;
+}
+
+.bento-card {
+  @apply bg-white rounded-[2.5rem] p-8 border-2 border-blue-osis-50 shadow-sm transition-all duration-300;
+}
+
+.bento-stat-card {
+  @apply rounded-[2rem] p-6 flex flex-col justify-between border-2 border-white shadow-sm transition-all hover:scale-[1.02];
+}
+
+.cute-input {
+  @apply w-full px-5 py-4 bg-blue-osis-50 border-2 border-transparent rounded-[1.5rem] focus:border-blue-osis-200 focus:bg-white focus:outline-none transition-all text-blue-900 font-medium;
+}
+
+.cute-button-primary {
+  @apply px-8 py-3 bg-blue-osis-400 text-white font-bold rounded-full hover:bg-blue-osis-500 hover:scale-105 active:scale-95 transition-all shadow-md shadow-blue-osis-200;
+}
+
+.cute-button-secondary {
+  @apply px-8 py-3 bg-white text-blue-osis-400 border-2 border-blue-osis-100 font-bold rounded-full hover:bg-blue-osis-50 hover:scale-105 active:scale-95 transition-all;
+}
+
+.cute-button-danger {
+  @apply px-4 py-2 bg-red-50 text-red-500 border-2 border-red-100 font-semibold rounded-xl hover:bg-red-100 active:scale-95 transition-all;
+}
+
+.cute-button-ghost {
+  @apply p-2 text-blue-osis-200 hover:text-blue-osis-500 hover:bg-blue-osis-50 rounded-xl transition-all;
+}
